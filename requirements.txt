@@ -1,0 +1,6 @@
+pyspark
+jupyter
+pandas
+matplotlib
+scipy
+scikit-learn
